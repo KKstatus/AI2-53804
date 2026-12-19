@@ -1,0 +1,18 @@
+#frame {
+  border: 1px solid black;
+  padding: 15px;
+  margin: 15px;
+}
+
+#frame > div > button {
+  margin-left: 10px;
+}
+
+li {
+  margin: 5px 0;
+}
+
+li a {
+  margin-left: 10px;
+  color: red;
+}
